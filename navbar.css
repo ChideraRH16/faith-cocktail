@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+    box-shadow: 5px 4px 4px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: ivory;
+    padding: 0 35px;
+    height: 80px;
+    align-items: center;
+
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+}
+header ul{
+    display: flex;
+    list-style-type: none;
+    gap: 60px;
+    height: fit-content;
+}
+li a{
+    text-decoration: none;
+    color: indigo;
+    font-size: 20px;
+    font-weight: 700;
+}
+li a:hover{
+    cursor: pointer;
+    text-decoration: underline coral;
+    
+}
+header h2{
+    font-size: 30px;
+    color: coral;
+}
+header h2 span{
+    color: indigo;
+}
+

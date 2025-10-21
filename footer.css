@@ -1,0 +1,36 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+footer{
+    background-color: indigo;
+    padding: 4%;
+    max-height: 90vh;
+    color: white;
+}
+#footy{
+    display: flex;
+    justify-content: space-between;
+}
+#foot2{
+    width: 20%;
+}
+#foot3{
+    width: 75%;
+    display: flex;
+    gap: 120px;
+}
+#foot3 ul li{
+    list-style-type: none;
+    margin-bottom: 10px;
+} 
+footer h3{
+    margin-bottom: 10px;
+}
+footer span{
+    color: coral;
+}
+#parap{
+    text-align: center;
+    margin-top: 30px;
+}

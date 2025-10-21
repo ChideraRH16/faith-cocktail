@@ -1,0 +1,102 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+    box-shadow: 5px 4px 4px;
+}
+nav{
+    display: flex;
+    gap: 25%;
+    background-color: ivory;
+    padding: 0 35px;
+    height: 80px;
+    align-items: center;
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header ul{
+    display: flex;
+    list-style-type: none;
+    gap: 60px;
+    height: fit-content;
+}
+li a{
+    text-decoration: none;
+    color: indigo;
+    font-size: 20px;
+    font-weight: 700;
+}
+li a:hover{
+    cursor: pointer;
+    text-decoration: underline coral;
+}
+.head h2 span{
+    color: indigo;
+}
+
+body{
+    background-color: ivory;
+}
+.sect{
+    background-color: whitesmoke;
+    width: 75%;
+    margin: auto;
+    margin-top: 60px;
+    max-height: 80vh;
+    box-shadow: -5px 4px 4px;
+    padding: 30px 20px;
+    margin-bottom: 20%;
+}
+.sect h3{
+    text-align: center;
+    font-family: 20px;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+.sect1{
+    display: flex;
+    justify-content: space-between;
+}
+.image img{
+    width: 70%;
+    height: 100%;
+    border-radius: 7px;
+}
+.image{
+    width: 48%;
+}
+.content{
+    width: 60%;
+}
+.sect1 .para{
+    border: 2px solid black;
+    padding: 2%;
+    color: white;
+    background-color: coral;
+    margin-top: 10px;
+    width: 85%;
+    border-radius: 6px;
+    border: none;
+}
+.sect button{
+    
+    padding: 7px 15px;
+    background-color: indigo;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left:350px;
+    max-width: fit-content;
+}
+.sect button a{
+    color: white;
+    text-decoration: none;
+}

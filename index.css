@@ -1,0 +1,142 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: ivory;
+}
+#sect{
+    width: 100%;
+    background-color: ivory;
+    display: flex;
+    justify-content: space-around;
+}
+#sect form{
+    margin-top: 40px;
+    border: 1px solid black;
+    box-shadow: 2px 4px 2px;
+    padding: 3%;
+    padding-right: 8%;
+    width: 50%;
+    border-radius: 5px;
+    border: none;
+    position: relative;
+}
+#sect form input{
+    padding: 7px 30px;
+    width: 100%;
+    border: 2px solid black;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+#sect button{
+    padding: 5px 10px;
+    background-color: indigo;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    position: absolute;
+    right: 10px;
+    top: 80px;
+}
+#sect button:hover{
+    cursor: pointer;
+    background-color: coral;
+    color: white;
+}
+#sect form h3{
+    letter-spacing: 3px;
+    color: indigo;
+}
+#sect form h3 span{
+    color: coral;
+}
+
+#sectt h2{
+    text-align: center;
+    color: indigo;
+    font-size: 20px;
+    margin-top: 40px;
+    margin-bottom: 65px;
+}
+#sectt{
+    padding: 5%;
+}
+#sectt .hero{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+article .image img{
+    width: 100%;
+    height: 50%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+article{
+    border: 2px solid black;
+    width: 45%;
+    max-height: 100vh;
+    background-color: whitesmoke;
+    border: none;
+    box-shadow: 5px 4px 4px;
+}
+.all{
+    padding: 13px;
+}
+.cate{
+    border: 2px solid black;
+    padding: 5px;
+    background-color: coral;
+    color: white;
+    border: none;
+    width: 70%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+article h3{
+    border: 2px solid black;
+    padding: 5px;
+    background-color: coral;
+    color: white;
+    border: none;
+    width: 40%;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+article button{
+    padding: 5px 10px;
+    background-color: indigo;
+    border-radius: 7px;
+}
+article button a{
+    text-decoration: none;
+    color: white;
+}
+#top {
+   position: absolute;
+}
+.icon{
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: coral;
+}
+.icon i{
+    color: indigo;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*Responsiveness*/
+@media (max-width:700) {
+    
+}
+@media(min-width:300px) and (max-width:400px){}
